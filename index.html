@@ -1,0 +1,186 @@
+"Loja de roupas" 
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>StyleStore - Moda que inspira</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd53') no-repeat center/cover;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .products {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .products h2 {
+      margin-bottom: 30px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product h3 {
+      margin: 10px 0;
+    }
+
+    .product p {
+      color: #888;
+    }
+
+    .cta {
+      background: #111;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .cta button {
+      padding: 10px 20px;
+      font-size: 1rem;
+      border: none;
+      background: #e91e63;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>StyleStore</h1>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Produtos</a>
+    <a href="#">Promoções</a>
+    <a href="#">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Nova Coleção 2026<br>Estilo que combina com você</h2>
+</section>
+
+<section class="products">
+  <h2>Destaques</h2>
+  <div class="product-grid">
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" alt="Camiseta">
+      <h3>Camiseta Casual</h3>
+      <p>R$ 79,90</p>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246" alt="Jaqueta">
+      <h3>Jaqueta Jeans</h3>
+      <p>R$ 199,90</p>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" alt="Vestido">
+      <h3>Vestido Elegante</h3>
+      <p>R$ 149,90</p>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1528701800489-20be3c7c7f72" alt="Calça">
+      <h3>Calça Slim</h3>
+      <p>R$ 129,90</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Ganhe 10% de desconto na primeira compra</h2>
+  <p>Cadastre seu e-mail e aproveite!</p>
+  <br>
+  <button>Quero desconto</button>
+</section>
+
+<footer>
+  <p>&copy; 2026 StyleStore - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
